@@ -1,0 +1,5 @@
+langchain>=1.5
+langchain-core>=1.8
+langchain-groq
+streamlit>=1.67
+python-dotenv>=1.2

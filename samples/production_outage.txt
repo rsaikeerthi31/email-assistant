@@ -1,0 +1,11 @@
+Subject: URGENT - Payment service failing in production
+
+Hi team,
+
+Since 9:40 AM the payment service has been returning 500 errors for about 30% of checkout requests. Customers are reporting failed payments.
+
+Pravallika, you deployed the last change to this service yesterday. Can you please check the logs right away, roll back if needed, and post an update in the incident channel within the next 30 minutes?
+
+Thanks,
+Rahul
+On-call manager
